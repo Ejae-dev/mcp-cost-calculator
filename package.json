@@ -1,0 +1,20 @@
+{
+  "name": "mcp-cost-calculator",
+  "version": "1.0.0",
+  "description": "Estimate LLM token costs when using multiple MCP servers",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-cost": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "llm", "tokens", "cost", "calculator", "claude", "gpt"],
+  "author": "Ejae",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.0"
+  }
+}
